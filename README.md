@@ -1,8 +1,38 @@
-# Veer Creation Hub
+# ARINA AI Server & Engine — Android | VEER CREATION
+
+**Explore AI server management, automation and MCP integrations on Android.**
+
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/magic616star666-bot/Veer-creation-/releases/tag/v1.0.0)
+
+**[Get ARINA v1.0.0 for free](https://github.com/magic616star666-bot/Veer-creation-/releases/tag/v1.0.0)** · [View all releases](https://github.com/magic616star666-bot/Veer-creation-/releases) · [Report feedback](https://github.com/magic616star666-bot/Veer-creation-/issues)
+
+### Discover ARINA
+
+- Server dashboard and 29 server control sections
+- AI control panel and AI control room
+- AI brain settings
+- Voice and audio controls
+- Web intelligence
+- Automation and MCP integrations
+
+Built by independent developer **VEER CREATION**. Explore the original screenshots below before installing.
+
+### Get started
+
+1. Open the official release link above.
+2. Download the APK from the release assets if available.
+3. Install on a compatible Android device, allowing installation from the trusted download source if required.
+4. Explore the app and report issues or suggestions with your Android version and device model.
+
+If you find ARINA useful, consider starring this repository and sharing the official release link. The downloadable APK is free; public distribution does not imply that the app source code is open source.
+
+---
+
+## Veer Creation Hub
 
 **Independent Android tools and software projects.** Mobile-first static website for GitHub Pages. No hosting subscription, API key, payment card, server, or database is required for the website itself.
 
-> **Status:** Platform files are prepared. No applications have been approved/listed. The site is not yet deployed to GitHub Pages. Github Sponsors is not yet activated or connected.
+> **Status:** The public catalog lists ARINA AI Server & Engine v1.0.0. GitHub Pages deployment has not been independently verified here. GitHub Sponsors is not configured in the catalog.
 
 ## Features
 
@@ -21,7 +51,7 @@ Repository already created and verified: https://github.com/magic616star666-bot/
 2. Commit changes to `main`.
 3. Open **Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save**.
 4. Once deployment succeeds, open `https://magic616star666-bot.github.io/Veer-creation-/`.
-5. The catalog intentionally starts at **zero published apps**.
+5. The initial catalog started empty; ARINA is now listed in the public catalog.
 
 Pages URL is not active until GitHub Pages has been enabled and deployment has succeeded.
 
@@ -58,7 +88,7 @@ index.html                   website
 publisher.html               local catalog editor
 assets/style.css             responsive design
 assets/site.js               browsing, translations, API checks
-assets/apps-data.js          public catalog & funding config (currently empty)
+assets/apps-data.js          public catalog & funding config
 assets/publisher.js          catalog generator
 assets/favicon.svg           vector logo
 .github/ISSUE_TEMPLATE/      reusable issue forms
