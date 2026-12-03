@@ -4,12 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#020208">
-<meta name="description" content="VEER CREATION — independent Android, AI and software projects. Explore the studio, projects and public GitHub releases.">
-<meta property="og:title" content="VEER CREATION — Software & AI Studio">
-<meta property="og:description" content="Android apps, AI experiments and independent software projects from VEER CREATION.">
+<meta name="description" content="Discover ARINA AI Server &amp; Engine for Android by VEER CREATION. Explore server controls, AI automation, MCP integrations and seven real app screenshots. Free APK on GitHub.">
+<meta property="og:title" content="ARINA AI Server &amp; Engine — Free Android APK | VEER CREATION">
+<meta property="og:description" content="Explore ARINA: 29 server control sections, AI control panel, brain settings, voice and web intelligence. View real screenshots and the official GitHub release.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://magic616star666-bot.github.io/Veer-creation-/">
+<meta property="og:image" content="https://magic616star666-bot.github.io/Veer-creation-/assets/arina/server-dashboard.jpg">
+<meta property="og:image:alt" content="Original ARINA Android server dashboard screenshot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ARINA AI Server &amp; Engine — Android">
+<meta name="twitter:description" content="AI server controls, automation and MCP integrations. Official free APK on GitHub.">
+<meta name="twitter:image" content="https://magic616star666-bot.github.io/Veer-creation-/assets/arina/server-dashboard.jpg">
+<link rel="canonical" href="https://magic616star666-bot.github.io/Veer-creation-/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<title>VEER CREATION — Software Developer & AI Engineer</title>
+<title>ARINA AI Server &amp; Engine for Android | VEER CREATION</title>
 <style>
 :root{--c1:#00f0ff;--c2:#ff00e5;--c3:#ffd400;--bg:#020208;--t:#e8f6ff;--m:#a2b3d3;--card:#091023}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -126,7 +134,7 @@ footer{position:relative;z-index:2;text-align:center;padding:40px 16px;font:12px
   <div class="pre">// SOFTWARE DEVELOPER × AI ENGINEER</div>
   <h1 class="title3d" id="t3d"><span class="l">VEER</span><span class="l l2">CREATION</span></h1>
   <div class="role">&gt; <span id="tp"></span><span class="cur"></span></div>
-  <div class="cta"><a class="btn" href="https://github.com/magic616star666-bot/Veer-creation-/releases/download/v1.0.0/arina-server-app.1.apk" aria-label="Download official ARINA AI Server APK">⬇ Download ARINA APK</a><a class="btn o" href="#downloads">View Releases</a><a class="btn o" href="#arina-screenshots">📱 View 7 App Screenshots</a><a class="btn o" href="#work">View Projects</a></div>
+  <div class="cta"><a class="btn" href="https://github.com/magic616star666-bot/Veer-creation-/releases/download/v1.0.0/arina-server-app.1.apk" aria-label="Download official ARINA AI Server APK">⬇ Download ARINA APK</a><a class="btn o" href="#downloads">View Releases</a><a class="btn o" href="#arina-screenshots">📱 View 7 App Screenshots</a><a class="btn o" href="#work">View Projects</a><button class="btn o" id="shareArina" type="button">Share ARINA</button></div><p id="shareStatus" role="status" style="margin-top:10px;color:var(--m);font-size:13px"></p>
   <a href="#arina-screenshots" style="display:block;width:min(100%,250px);margin:24px auto 0;text-decoration:none;color:var(--c1);font-weight:700;text-align:center"><img src="assets/arina/server-dashboard.jpg" alt="ARINA server dashboard — open seven original screenshots" width="691" height="1536" style="display:block;width:100%;height:auto;border:1px solid #00f0ff88;border-radius:14px;margin-bottom:10px" fetchpriority="high">VIEW ALL 7 SCREENSHOTS ↓</a>
   <div class="scroll">SCROLL ↓</div>
 </header>
@@ -180,11 +188,12 @@ footer{position:relative;z-index:2;text-align:center;padding:40px 16px;font:12px
 </section>
 </main>
 <footer>© <span id="year">2026</span> VEER CREATION · ENGINEERED WITH ⚡</footer>
-<script defer src="assets/apps-data.js"></script>
+<script src="assets/apps-data.js"></script>
 <script>
 'use strict';
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
+$('shareArina').addEventListener('click',async()=>{const url="https://github.com/magic616star666-bot/Veer-creation-/releases/tag/v1.0.0";const status=$('shareStatus');try{if(navigator.share){await navigator.share({title:'ARINA AI Server & Engine',text:'Explore ARINA for Android by VEER CREATION.',url});return;}if(navigator.clipboard){await navigator.clipboard.writeText(url);status.textContent='Official release link copied.';return;}}catch(e){if(e.name==='AbortError')return;}status.textContent='Share this official release: ';const a=document.createElement('a');a.href=url;a.textContent=url;status.append(a);});
 $('year').textContent=new Date().getFullYear();
 const dismiss=()=>{$('loader').classList.add('hide')};
 addEventListener('load',()=>setTimeout(dismiss,reducedMotion?50:1400),{once:true});
